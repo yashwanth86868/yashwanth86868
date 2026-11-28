@@ -1,51 +1,45 @@
-## Hi there 👋
+# Yashwanth Balija
 
-# Hi, I'm Yashwanth Balija 👋
+<p align="center">
+  <img src="assets/intro.svg?v=1" alt="Yashwanth Balija — aspiring AI engineer" width="100%">
+</p>
 
-### Aspiring Python Developer | AI/ML Engineer
+## Right now
 
-I'm an Electronics and Communication Engineering graduate passionate about Python programming, Machine Learning, and building practical software applications.
+<p align="center">
+  <img src="assets/right-now.svg?v=1" alt="What I'm building, learning, and reading" width="100%">
+</p>
 
-I'm continuously improving my software development skills through hands-on projects and learning modern technologies.
+## My toolkit
 
-### 🚀 Technical Skills
+<p align="center">
+  <img src="assets/toolkit.svg?v=1" alt="My technology stack" width="100%">
+</p>
 
-- **Programming:** Python
-- **Machine Learning:** Scikit-learn, Pandas, NumPy
-- **Backend Development:** FastAPI, REST APIs
-- **Tools:** Git, GitHub, VS Code
-- **Deployment & DevOps:** Docker, Docker Compose, GitHub Actions
-- **Testing:** Pytest
+## A little about me
 
-### 💻 Featured Projects
+<p align="center">
+  <img src="assets/card.svg?v=1" alt="Yashwanth Balija collectible trading card" width="100%">
+</p>
 
-**1. Random Forest Classification API**
+## Say hi
 
-A machine learning classification project deployed as a REST API using FastAPI.
+<p align="center">
+  <img src="assets/say-hi.svg?v=1" alt="Contact and social links" width="100%">
+</p>
 
-- Random Forest classification
-- Model serialization using Pickle
-- API testing using Pytest
-- Docker containerization
-- GitHub Actions CI
+- **GitHub:** [github.com/yashwanth86868](https://github.com/yashwanth86868)
+- **LinkedIn:** Not provided yet
+- **Portfolio:** Coming soon
 
-🔗 [View Project](https://github.com/yashwanth86868/RandomForest-Classifier-API)
+## Featured projects
 
-### 📚 Currently Learning
+| Project | Description | Repository |
+|---|---|---|
+| Cryptocurrency Price Prediction | Predicting cryptocurrency prices using machine learning. | [View project](https://github.com/yashwanth86868/Crypto-Price-Prediction) |
+| Customer Churn Prediction | Predicting customer churn using XGBoost classification. | [View project](https://github.com/yashwanth86868/Customer-Churn-Prediction-XGBoost-2) |
+| Random Forest Classifier API | Machine learning prediction API with a Streamlit frontend. | [View project](https://github.com/yashwanth86868/RandomForest-Classifier-API) |
 
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Advanced Python
-- FastAPI and Backend Development
-- SQL and Database Management
-- Machine Learning and MLOps
-- CI/CD and Cloud Technologies
+---
 
-### 🎯 Career Goal
-
-To start my career as a Python Developer or AI/ML Engineer, contribute to real-world software projects, and continuously grow as an engineer.
-
-### 🤝 Connect With Me
-
-- GitHub: [@yashwanth86868](https://github.com/yashwanth86868)
-
+**Currently open to opportunities** in AI Engineering, Data Science, and Generative AI Development.
